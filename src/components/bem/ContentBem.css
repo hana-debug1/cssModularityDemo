@@ -1,0 +1,39 @@
+.content-card {
+  padding: 26px;
+  background-color: white;
+  border: 1px solid #dbe3ee;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(15 23 42 / 8%);
+}
+
+.content-card__component-name {
+  margin-top: 0;
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.content-card__title {
+  margin-bottom: 10px;
+}
+
+.content-card__description {
+  color: #475569;
+}
+
+.content-card__button {
+  padding: 12px 24px;
+  background-color: royalblue;
+  color: white;
+  border: 2px solid navy;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.content-card__class-information {
+  margin-bottom: 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}

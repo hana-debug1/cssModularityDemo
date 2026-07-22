@@ -1,0 +1,39 @@
+.header-card {
+  padding: 26px;
+  background-color: white;
+  border: 1px solid #dbe3ee;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(15 23 42 / 8%);
+}
+
+.header-card__component-name {
+  margin-top: 0;
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.header-card__title {
+  margin-bottom: 10px;
+}
+
+.header-card__description {
+  color: #475569;
+}
+
+.header-card__button {
+  padding: 12px 24px;
+  background-color: orange;
+  color: #111827;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.header-card__class-information {
+  margin-bottom: 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
